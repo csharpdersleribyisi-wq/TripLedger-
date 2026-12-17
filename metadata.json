@@ -1,0 +1,6 @@
+{
+  "name": "TripLedger",
+  "description": "Group trip split-expense calculator for shared lodging, meals, and transit receipts with live balances and minimum settle-up transfers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
